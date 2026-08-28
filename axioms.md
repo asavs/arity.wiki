@@ -133,6 +133,17 @@ archivist's is the best evidence for what it *did*. Same distinction the biograp
 draws between interview and transcript. Both land in the tier from axiom 8 that the kernel
 belonged to.
 
+**Corollary — the staff, too.** Found 2026-08-28: five houses ran the same brief and none was
+asked how it went. The judge scored artifacts, the senior scored conditions, and the one
+account that could have explained *why* a house cut the module map or faked a call was never
+collected. Every staff run ends by resuming the house's own session and asking it, with no
+tools, for its report — before the archivist writes, and before the senior forms a view.
+A fresh model asked afterward is not the subject; that would be fiction.
+
+**Corollary — evidence outlives the house.** A house's demo overwrote the CLI's own JSON
+result; another's session log was never exported. The relay copies transcripts *before* the
+house runs anything, and the record is never stored where the house can write.
+
 ## 11. The system has a pulse — *proposed 2026-08-28, strike if wrong*
 
 A fixed cadence wakes the Voice with a true, small message when nobody has said anything — a
