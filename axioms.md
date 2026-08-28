@@ -218,6 +218,41 @@ to the wire itself.
 A rule, not a mood. When a vendor's thing and my own machine both work, mine wins, even when it
 costs setup time. Write it down so it stops being re-argued.
 
+## 13. The seam test: the droplet and the collective
+
+> Truly, this app is a member of a collective humanity trying to build software around their LLMs.
+> The meeting place isn't built by one person; it forms as everyone builds their own droplets toward
+> the same swirling gravity well.
+
+Every chunk we design or build must answer three questions before it is considered done:
+
+1. **The Male Join (Replaceability):** Can this entire chunk be ripped out tomorrow and replaced
+   by an external tool (Pi, Hermes, LiteLLM, a Rust daemon) without any other part of the system noticing?
+2. **The Female Joins (Pluggability):** What explicit sockets does this chunk expose? Can an alien
+   binary (a Rust computer-use hook, an MCP server, an external vector DB) plug in cleanly with zero
+   glue in the core?
+3. **The Boundary of Intent (Why Ours vs. Rented?):** What is the specific, unbuilt opinion we own
+   (quota-reset-aware casting, the "hi luv u" pulse, the impartial archivist), versus commodity
+   execution that collective humanity will build better than us?
+
+The stack audit across the five seams (see [[research/2026-08-28-the-humanity-stack-survey]]):
+
+- **Ingress & Senses (Transports):**
+  - *What humanity built:* LiveKit Agents (WebRTC VAD/barge-in), Pipecat, Cartesia streaming WebSockets, Asterisk AudioSocket (PCM16 TCP), Sendblue iMessage, Matrix SDK, Serenity/Hikari (Discord Gateway/REST buckets), Tauri v2 desktop daemons.
+  - *The Join:* Transports ingest raw wire protocols and emit `Event::UserMessage` / `Event::Interrupt`; receive `Effect::EmitMessage`. Core logic never touches telephony or WebSockets.
+  - *Language:* Rust for audio packet framing & OS hooks; Python/Node for messaging bots.
+- **Market & Routing (ModelProvider):**
+  - *What humanity built:* RouteLLM (Matrix Factorization win-rate classifier), Not Diamond (Pareto cost/quality optimizer), vLLM Semantic Router, OpenRouter Auto, LiteLLM (latency/usage load balancer + circuit breakers), CLIProxyAPI (seat pooling).
+  - *The Join:* Accepts `CallModel`, returns `ModelCompleted` / `ModelFailed`. Quota-reset dynamic weighting ($C_{\text{eff}} \to 0$ before expiration deadline) and prefix cache layer preservation (System $\to$ Tools $\to$ Repo Map $\to$ History $\to$ Tail) plug in here.
+- **The Spine & Mind (Pure Statechart):**
+  - *What humanity built:* XState v5 (`getNextSnapshot` pure reducer), LangGraph (Pregel supersteps, checkpointer snapshots for deterministic replay), Erlang/OTP / Rust Ractor supervision trees.
+  - *The Join:* `transition(state, event) -> (new_state, list[effects])`. Pure reducer with zero I/O. Runs in Python, WASM, or an actor node.
+- **The Hands & Body (ToolRunner):**
+  - *What humanity built:* Anthropic Computer Use API (XGA coordinate scaling), UI-TARS (VLM coordinate prediction), native Rust `windows-rs` Direct3D DXGI GPU desktop capture + `uiautomation-rs` COM accessibility trees, MCP (JSON-RPC over stdio/Streamable HTTP), Pi/omp (`hashline` CRC32 line anchors, Tree-sitter AST mutations, ConPTY supervision), Firecracker microVMs ($<125\text{ms}$ boot over `vsock`).
+  - *The Join:* Accepts `ExecuteTool`, returns `ToolCompleted`. Supports unary, streaming, and interactive PTY sessions.
+- **Memory & Provenance (RecordStore & Observer):**
+  - *What humanity built:* Letta/MemGPT (3-tier: Core working memory $\to$ Recall history $\to$ Archival vector store), Zep/Graphiti (temporal knowledge graph with `valid_from` / `valid_to` edge lifetimes), GraphRAG (Leiden community summaries), LanceDB, OpenTelemetry GenAI Semantic Conventions, Langfuse/Phoenix (Bradley-Terry eval judges).
+  - *The Join:* `RecordStore` accepts structured records. `Observer` passively sniffs events and effects on the wire, letting the impartial archivist audit claimed model changes against real tool logs without invading the agent loop.
 ---
 
 ## 0. The why
