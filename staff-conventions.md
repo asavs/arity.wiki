@@ -9,6 +9,18 @@ wastes a run.
 | **Antigravity** (`agy` 1.1.5) | `agy --print-timeout 8m --output-format json --print "<brief>"` | `--print` takes the prompt as its value — **brief must be last**. Writes its report to `~/.gemini/antigravity-cli/brain/<id>/*.md`; copy it out. Cites bare domain roots, not deep links — treat sourcing as weak. Does not report which model it used. **Headless, it auto-denies its own `read_file` tool** — `--add-dir` doesn't help; inline any file it needs into the prompt. Never reach for `--dangerously-skip-permissions` to get around this. |
 | **omp** (`omp` v17) | not yet used as staff | Roles/agents in `~/.omp/agent/`. |
 
+## Commit conventions (for the commit-writer role)
+
+- One concern per commit, ordered by dependency: scaffolding, then principles, then research,
+  then artifacts that cite them.
+- Subject: `type(scope): imperative verb ...`, under 72 characters. Types: `docs`, `chore`,
+  `feat`, `fix`, `refactor`, `test`. Scope is the directory or subsystem.
+- Body only when the subject can't carry it: what and why, never how it felt. No adjectives,
+  no narration, no attribution, no links.
+- A forgotten file goes into the commit it belongs to (`--fixup` + autosquash) while nothing is
+  pushed; never a "forgot one" commit.
+- Line endings are normalized by `.gitattributes`; ignore the CRLF warnings.
+
 ## Briefing rules that have held
 
 - One question per staffer. Ask for a source URL per claim and an explicit "could not verify" section.
