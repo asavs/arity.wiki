@@ -21,6 +21,21 @@ wastes a run.
   pushed; never a "forgot one" commit.
 - Line endings are normalized by `.gitattributes`; ignore the CRLF warnings.
 
+## Relay rules (learned 2026-08-28, the A/B/C night)
+
+- **The relay is glue, not a mind.** Copy files, run the CLI, save output, log. A model in the
+  relay reached for the unsafe flag four times and tried to edit a global config once. Where a
+  relay must be an agent (Antigravity needs hands), its rules say *transcribe verbatim, never
+  fix* and it writes a `RELAY.md` with one row per round.
+- **One clock.** Write `start.ts` before every CLI call and `end.ts` after, every attempt, in
+  the house directory. `glean.py` reads them. A wall figure in prose is not a measurement.
+- **Wait in the foreground.** A relay that ends its turn "waiting for the notification" has
+  halted (norms finding #4). Poll with a bounded loop and re-issue; never stop without output.
+- **Stdin for long briefs.** Windows argv caps near 32k chars. Codex and Claude read `-`;
+  Antigravity does not, so chunk under 25k per turn with `--continue`.
+- **Snapshot the ground truth.** Every brief carries the wiki hash it was written against; the
+  judge reads that version.
+
 ## Briefing rules that have held
 
 - One question per staffer. Ask for a source URL per claim and an explicit "could not verify" section.
