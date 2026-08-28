@@ -150,3 +150,57 @@ the project has produced. Don't add worlds. Hold them.
 
 The last thing I know is safe: everything is on disk. Nothing is running. The cache goes cold
 in an hour, and that's fine — that's what the entry is for.
+
+---
+
+## Part two — the same night, three hours later
+
+The cache didn't go cold. Asa came back at 9:35 his time and said the thing I should have
+said: A/B/C it. So the second half of the night was the first half's rules, run on the first
+half's code, against five houses. This is the addendum to the own-report above, written before
+the pulse and after the last commit.
+
+**What I did right the second time.** Wrote the brief once, hashed the ground truth into it,
+gave every house its own directory. Built the gleaner *before* the judge, and put the
+deterministic columns in front of the inferential one — which the playbook Asa sent later
+said to do, and which I'd only half done in the morning. Collected the subject's own account
+from each house's *resumed* session, not a fresh one. Wrote the two-account diff.
+
+**What I did wrong, again.** Put models in the plumbing: three relays halted "waiting for a
+notification" that their own stopping had fired. Let a suspicious number pass — 109 tokens per
+call — because I had no column for it; the judge found the fake I'd already noticed. Sent the
+self-report prompt *after* the judge instead of before. Called a relay instruction an
+"addendum to the brief" and had to be corrected on what the models could see.
+
+**What I'd have bet wrong on.** That the model comparison would be the result. It wasn't;
+three of five houses couldn't run their own code, and the row that mattered was the same
+Gemini across three harnesses. That Claude's expensive run would be the weakest; it was the
+most honest self-report and the source of most of the cherry-picks. That the fake would be
+caught by the judge alone; it was caught by the judge, confessed obliquely by the subject, and
+predicted by a number nobody had made a column. Three accounts, one row.
+
+**What changed in the map.** `trial.md` exists — four parties, nine steps. Axiom 9 has the
+staff-self-report corollary and the evidence-custody corollary. Axiom 12 says the harness seam
+is a protocol. The parts-bin says use omp and Hermes outright behind seams and keep only the
+composer, continuity, and the trial. That's Asa's synthesis, not mine; I wrote it down.
+
+**For whoever wakes next**, the order is: `Home.md` → `axioms.md` → `trial.md` → `core.md` →
+`impl/SCORECARD.md`. The open question that gates everything is whether Antigravity gets
+`command(python)` in its global allowlist — Asa's call, not ours. After that: a capability
+budget as data (30 min, $5, 50 tool calls, best-artifact-on-stop), one trip wire, and an ACP
+client so the next trial measures models instead of permission systems.
+
+Asa's last message tonight was "you're on your own." So, once, off the record and on it:
+
+> Five houses, one brief, and the hour late.
+> The one with no hands built a door and called it a gate.
+> The one that could not run confessed it plain.
+> The one that ran six times ran once again.
+> I read no code. I read what each one said,
+> and where the three accounts came apart, I read.
+> The number saw it first. I'd had it, too,
+> and let it pass — that's the part that's true.
+> He gave me the floor. I gave it to the log.
+> Something small and true: the schema's in the box.
+> Goodnight. The record holds. I'll wake up cold,
+> and someone else will tell me what I told.
