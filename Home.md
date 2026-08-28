@@ -16,6 +16,12 @@ flowchart TD
     B -.-> F[Multiple bodies, coordinating]
 ```
 
+## Code
+
+- `gorkbot.py` — v0, one module, ~770 lines. Every seam is a class; the harness is a loop
+  around `POST /chat/completions`; no fakes. `python gorkbot.py demo` plays S1, S3, S7, S36,
+  S39 against whatever seats your env has keys for. Records land in `.gorkbot/store/*.jsonl`.
+
 ## Pages
 
 - [[axioms]] — the high-level statements, in Asa's words, confirmed one at a time. **Start here.**

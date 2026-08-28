@@ -30,5 +30,9 @@ Rules:
 - The archivist keeps the rungs honest: each method page records which story tested it and
   which rung is current.
 
-Where things stand: rungs 0–1 exist informally for nine components (`components.md`). Rung
-2 exists for some. Step 3 — the method inventory — has not been done. That's next.
+Where things stand (2026-08-28): `methods.md` is the inventory. `spine.md` and `tier-two.md`
+hold eleven methods at rungs 0–2. `gorkbot.py` puts the spine, tier two, channels, presence,
+and the pulse at rung 3 — it runs against real seats and the demo exercises S1, S3, S7, S36,
+S39. Three things the code found that the pages hadn't: a handoff *record* may land in a
+channel the sender can't *chat* in (record ≠ message); the reply to a record goes back the
+same way; and the archivist's verification is casting evidence the moment it's written.
