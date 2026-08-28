@@ -29,6 +29,7 @@ flowchart TD
 ## Pages
 
 - [[axioms]] — the high-level statements, in Asa's words, confirmed one at a time. **Start here.**
+- [[trial]] — what every A/B/C test is: subjects, parent, judge, archivist; the nine steps; the rules from doing it once
 - [[method]] — the ladder: stories → machinery → methods → rungs (diagram, English, pseudocode, Python, C)
 - [[core]] — what the core is by its five verbs, which are projects (brokie, cocktail, megaminds), which are plugs, and the thin original part: composer + continuity + many-kernels-per-task
 - [[components]] — core vs plugs, nine parts, what's already built
