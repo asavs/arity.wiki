@@ -22,6 +22,10 @@ flowchart TD
   around `POST /chat/completions`; no fakes. `python gorkbot.py demo` plays S1, S3, S7, S36,
   S39 against whatever seats your env has keys for. Records land in `.gorkbot/store/*.jsonl`.
 
+- `impl/` — the same brief given to five houses (Codex, Antigravity ×2, Claude Code, omp),
+  each in its own directory; `impl/SCORECARD.md` has the validity gate, the blind judge, the
+  context owner's account, where they disagree, and the cherry-pick list. `glean.py` measures.
+
 ## Pages
 
 - [[axioms]] — the high-level statements, in Asa's words, confirmed one at a time. **Start here.**

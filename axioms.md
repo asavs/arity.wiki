@@ -171,6 +171,12 @@ Two corollaries:
   Codex for GPT, Antigravity for Gemini — so every model is happy at home. The second omp
   beats Antigravity on the scorecard for a role, the harness plug swaps and nothing else
   notices. Harness is a casting axis, evidenced like the others (axiom 3).
+- **The harness seam is a protocol.** Found 2026-08-28 (`impl/SCORECARD.md`): five houses,
+  one brief, four permission systems — three houses couldn't run their own code, and the same
+  Gemini model went from "doesn't import" to "runs" purely by changing harness. Home turf only
+  works behind one agent client protocol that hands every house the same read/write/run in its
+  box, the same brief delivery, the same clock, and the same log. Until then a cross-house
+  comparison is a harness comparison.
 
 ## 10. The red phone is a public address, not an alarm
 
