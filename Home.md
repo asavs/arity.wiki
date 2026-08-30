@@ -42,6 +42,7 @@ flowchart TD
 - [[staff-conventions]] — how the voice calls Codex / Antigravity / omp non-interactively
 - [[research/2026-08-28-orchestrator-field-notes]] — the kernel's own report from the night it was the core: what each verb felt like, ten places a machine should have done it, what surprised it
 - [[research/2026-08-28-the-humanity-stack-survey]] — the stack survey across five seams: what humanity built, the female joins, replaceability, language choices, and prompt cache math
+- [[the-geometry-of-arity]] — spirals, flowers, phyllotaxis, Vogel's model, the golden ratio, and the arity ladder ($0 \to 1 \to 2 \to 3 \to \text{Fibonacci} \to n$)
 - `research/` — raw staff reports, dated, by staffer
 - [[what-i-want]] — first-draft map, seven layers; partly superseded by the axioms
 - [[first-run]] — the concrete first experiment: pi on a snapshot VM, empty prompt, watch for a day
