@@ -108,7 +108,7 @@ Two refinements from Asa:
   five minutes. Knowing this by heart is exactly the tiredness axiom 0 is about. The router
   carries it so Asa doesn't.
 
-## 8. Memory is tiered by distance from Asa
+## 8. Memory is tiered by distance from Asa — deferred to 1.0.1
 
 Every fresh kernel wakes **cold** and is told a few universal basic facts, and has read access
 to a variety of files. How much of Asa it's told depends on how close it sits to him:
@@ -116,10 +116,11 @@ to a variety of files. How much of Asa it's told depends on how close it sits to
 > A super deep nested engineering bot doesn't need to know Asa. Somewhere in between might. The
 > one I'm directly talking to should.
 
-So there is no single "the memory." There's a gradient: the voice knows the biograph; a middle
+So there is no single "the memory." There's a gradient: the voice/reception knows the biograph; a middle
 bot knows the project; a leaf bot knows the task. Giving a leaf the whole picture isn't
 generosity — it's the same mistake as giving it every tool (axiom 2's corollary).
 
+1.0.0 doesn't build this yet (deferred 2026-09-02) — it needs the kernel and its levers assembled more cleanly first. For now every kernel wakes with one wake line, its role prompt, its skills, and its recent ledger entries.
 ## 9. Two accounts of every kernel
 
 Each kernel writes **its own report** before it dies — first person, what it did and what it
@@ -144,19 +145,11 @@ A fresh model asked afterward is not the subject; that would be fiction.
 result; another's session log was never exported. The relay copies transcripts *before* the
 house runs anything, and the record is never stored where the house can write.
 
-## 11. The system has a pulse — *proposed 2026-08-28, strike if wrong*
+## 11. Keep the cache warm (formerly "the pulse", replaced 2026-09-02)
 
-A fixed cadence wakes the Voice with a true, small message when nobody has said anything — a
-timestamp, or "hi luv u." The Voice decides whether the tick means nothing or something.
+The pulse (`Tick`) is gone. A keepalive timer replaces it: since a return is likelier than not, and a ping costs less than losing a subscription seat's warm cache, ping the warm kernel with a single token before its warm window closes. That keeps the K/V prefix alive without cluttering the conversation or the ledger.
 
-Its smallest form is the keepalive: while a return is likelier than not and a ping costs less
-than going cold, ping the warm kernel and it answers with almost nothing; when the odds are
-gone, let it go cold and let the archivist write. Idle ticks are paid for by quota that would
-otherwise expire, so self-directed work is what the system does with tokens that were going
-to die anyway. What a bot does with an empty tick is aptitude data (axiom 2).
-
-No kernel is told the hour it would have died. It is told it will be visited.
-
+In the REPL, a background thread sends one throwaway one-token call on the same prefix once the window has thirty seconds left, at most three times per silence, and only on subscription seats where the ping is free. It never touches the journal or the conversation.
 ## 12. An elegant core, and everything else plugs in
 
 > Have an elegant kernel and be able to plug in anything we need — Sendblue or Slack or pi or
